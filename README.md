@@ -458,6 +458,6 @@ thin-file strength** and **flag paper-strong weakness**.
 
 ## 13. Team
 
-**Team Anvay** — IDBI Innovation Hackathon  
+**Team Anvay** — IDBI Innovation Hackathon . 
 
 Product: **IDBI MSME Financial Health Card** · Bank Lending
