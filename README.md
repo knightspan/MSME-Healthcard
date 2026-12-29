@@ -41,7 +41,7 @@ when their **cash-flow and compliance behaviour** is observable through alternat
 This platform demonstrates how a bank can:
 
 - Produce a **transparent, multidimensional health score** from alternate data within seconds
-- Surface **risk and strength flags** that map 1:1 to the underlying inputs
+- Surface **risk and strength flags** that map 1:1 to the underlying inputs.
 - Layer a **model-based PD estimate** with feature-level explainability (SHAP)
 - Support underwriters with **grounded AI assistance**, **memo export**, and **scenario analysis**
 - Emit **OCEN-compatible** structured output for LSP / ULI handoff
